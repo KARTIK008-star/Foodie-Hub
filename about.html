@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+    }
+
+    .about{
+      width:90%;
+      margin:auto;
+      padding:50px 0;
+    }
+
+    .about h1{
+      text-align:center;
+      color:#ff5722;
+      margin-bottom:30px;
+      font-size:40px;
+    }
+
+    .about-container{
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:40px;
+      flex-wrap:wrap;
+      background:white;
+      padding:30px;
+      border-radius:10px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .about-image img{
+      width:350px;
+      border-radius:10px;
+    }
+
+    .about-text{
+      max-width:500px;
+    }
+
+    .about-text h2{
+      color:#333;
+      margin-bottom:15px;
+    }
+
+    .about-text p{
+      color:#555;
+      line-height:1.8;
+      margin-bottom:20px;
+    }
+
+    .btn{
+      display:inline-block;
+      padding:10px 20px;
+      background:#ff5722;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+    }
+
+    header{
+    background-color: #ff5722;
+    padding: 15px 0;
+}
+
+nav{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1{
+    color: white;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+  </style>
+
+</head>
+<body>
+    <header>
+    <nav>
+      <h1>Foodie Hub</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="about">
+
+    <h1>About Us</h1>
+
+    <div class="about-container">
+
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?q=80&w=800&auto=format&fit=crop" alt="Restaurant">
+      </div>
+
+      <div class="about-text">
+        <h2>Welcome to Foodie Hub</h2>
+
+        <p>
+          Foodie Hub is a place where delicious food meets great quality.
+          We serve fresh and tasty meals made with love and care.
+          Our goal is to provide the best food experience to every customer.
+        </p>
+
+        <p>
+          From burgers and pizzas to healthy salads and pasta,
+          we have something for everyone. Enjoy fast delivery,
+          affordable prices, and amazing taste all in one place.
+        </p>
+
+        <a href="#" class="btn">Read More</a>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>

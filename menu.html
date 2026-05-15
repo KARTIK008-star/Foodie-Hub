@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Food Menu</title>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:Arial, sans-serif;
+    }
+
+    body{
+      background:#f4f4f4;
+    }
+
+    .menu{
+      width:90%;
+      margin:auto;
+      padding:40px 0;
+      text-align:center;
+    }
+
+    .menu h1{
+      margin-bottom:30px;
+      color:#ff5722;
+      font-size:40px;
+    }
+
+    .menu-container{
+      display:flex;
+      justify-content:center;
+      flex-wrap:wrap;
+      gap:20px;
+    }
+
+    .card{
+      background:white;
+      width:250px;
+      border-radius:10px;
+      overflow:hidden;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+      transition:0.3s;
+    }
+
+    .card:hover{
+      transform:scale(1.05);
+    }
+
+    .card img{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+    }
+
+    .card h2{
+      margin:15px 0 10px;
+    }
+
+    .price{
+      color:#ff5722;
+      font-size:20px;
+      margin-bottom:15px;
+    }
+
+    .btn{
+      display:inline-block;
+      margin-bottom:20px;
+      padding:10px 20px;
+      background:#ff5722;
+      color:white;
+      text-decoration:none;
+      border-radius:5px;
+    }
+/* navbar */
+
+header{
+    background-color: #ff5722;
+    padding: 15px 0;
+}
+
+nav{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1{
+    color: white;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 20px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+
+
+  </style>
+</head>
+<body>
+    <header>
+    <nav>
+      <h1>Foodie Hub</h1>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="menu">
+
+    <h1>Our Menu</h1>
+
+    <div class="menu-container">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=800&auto=format&fit=crop" alt="">
+        <h2>Burger</h2>
+        <p class="price">₹149</p>
+        <a href="#" class="btn">Buy Now</a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?q=80&w=800&auto=format&fit=crop" alt="">
+        <h2>Pizza</h2>
+        <p class="price">₹299</p>
+        <a href="#" class="btn">Buy Now</a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?q=80&w=800&auto=format&fit=crop" alt="">
+        <h2>Pasta</h2>
+        <p class="price">₹199</p>
+        <a href="#" class="btn">Buy Now</a>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=800&auto=format&fit=crop" alt="">
+        <h2>Salad</h2>
+        <p class="price">₹129</p>
+        <a href="#" class="btn">Buy Now</a>
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
